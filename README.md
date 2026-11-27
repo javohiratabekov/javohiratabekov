@@ -24,6 +24,7 @@ My work is mostly **process optimization**, not just reporting: production costi
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
 | 🚚 **Distro** | FMCG field sales & distribution system: mobile orders, credit approvals, stock, delivery and customer debt, connected to SAP B1 | NestJS · Next.js · Expo · PostgreSQL |
+| 📱 **Distro mobile app** | Offline-first app for sales reps and drivers: GPS daily route, outlet visits, orders, deliveries, returns, cash collection and barcode scanning, syncing when back online. Uzbek, Russian and English | React Native · Expo · SQLite |
 | 🔭 **FlowERP AI** | Interactive flow map of the SAP B1 document chain, from purchase and sales orders to payment, showing where documents are stuck and what blocks the process | React · React Flow · Recharts · Tailwind |
 | 🏗️ **Production-to-distribution live monitor** | Real-time 3D view of the order-to-cash flow, from production to payment, with KPIs, stock and alerts from SAP B1 | Node.js · Express · three.js · SAP HANA |
 | 🛒 **B2B dealer platform** | Dealers order from their phone at their own prices, and orders post to SAP B1 as quotations via the Service Layer. Also covers returns, account statements, chat and a staff admin panel | NestJS · Expo · React · PostgreSQL |

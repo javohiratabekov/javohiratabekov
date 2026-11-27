@@ -25,7 +25,7 @@ My work is mostly **process optimization**, not just reporting: production costi
 | :-- | :-- | :-- |
 | 🚚 **Distro** | FMCG field sales & distribution system: mobile orders, credit approvals, stock, delivery and customer debt, connected to SAP B1 | NestJS · Next.js · Expo · PostgreSQL |
 | 🔭 **FlowERP AI** | SaaS analytics platform for SAP B1 | SAP B1 · BI |
-| 🏗️ **Production-to-distribution live monitor** | Real-time 3D view of the full order-to-cash flow, from production receipts and warehouse transfers to dealer orders, deliveries, invoicing and payment collection, fed live from SAP B1 (HANA). Tracks daily output, stock by warehouse, receivables aging, intercompany balances and alerts, with TV wall mode and a mobile 2D dashboard | Node.js · Express · three.js · SAP HANA |
+| 🏗️ **Production-to-distribution live monitor** | Real-time 3D view of the order-to-cash flow, from production to payment, with KPIs, stock and alerts from SAP B1 | Node.js · Express · three.js · SAP HANA |
 | 🛒 **B2B dealer platform** | Dealer ordering portal integrated with the SAP B1 Service Layer | Next.js · PostgreSQL |
 
 ### 🛠️ Tech stack
